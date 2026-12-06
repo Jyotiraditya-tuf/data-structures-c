@@ -21,23 +21,16 @@ void traverseList(struct Node* head) {
 }
 
 int main() {
-    // Allocate memory for 3 nodes
     struct Node* head = (struct Node*)malloc(sizeof(struct Node));
     struct Node* second = (struct Node*)malloc(sizeof(struct Node));
     struct Node* third = (struct Node*)malloc(sizeof(struct Node));
 
-    // Assign data and link the nodes
     head->data = 10;
     head->next = second;
-
     second->data = 20;
     second->next = third;
-
     third->data = 30;
     third->next = NULL;
-
-    // Traverse and print the list
-    traverseList(head); // Output: 10 -> 20 -> 30 -> NULL
-
+    traverseList(head);
     return 0;
 }
